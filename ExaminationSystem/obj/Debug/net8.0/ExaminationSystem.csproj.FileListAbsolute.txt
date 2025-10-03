@@ -12,3 +12,4 @@ D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\Examination
 D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.pdb
 D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.genruntimeconfig.cache
 D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ref\ExaminationSystem.dll
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.sourcelink.json
