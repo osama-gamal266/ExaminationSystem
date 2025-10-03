@@ -1,0 +1,14 @@
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.exe
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.deps.json
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.runtimeconfig.json
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.dll
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.pdb
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfoInputs.cache
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfo.cs
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.CoreCompileInputs.cache
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.dll
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\refint\ExaminationSystem.dll
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.pdb
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.genruntimeconfig.cache
+D:\_ITI_2025_Content_4months\Work_Code\Advanced C#\FinalProject1OnC#\ExaminationSystem\obj\Debug\net8.0\ref\ExaminationSystem.dll
